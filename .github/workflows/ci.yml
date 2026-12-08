@@ -11,8 +11,4 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - run: python3 scripts/generate.py --check
-      - run: python3 -m unittest discover -s tests -p 'test_contract.py'
-      - run: |
-          mvn -B -ntp test package
-
+      - run: python3 scripts/ci.py
