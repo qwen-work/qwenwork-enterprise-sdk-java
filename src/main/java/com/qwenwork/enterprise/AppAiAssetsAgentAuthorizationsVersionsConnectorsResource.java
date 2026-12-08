@@ -1,0 +1,10 @@
+package com.qwenwork.enterprise;
+import java.io.*;
+import java.util.*;
+public class AppAiAssetsAgentAuthorizationsVersionsConnectorsResource {
+protected final Client client;
+public AppAiAssetsAgentAuthorizationsVersionsConnectorsResource(Client client) {this.client=client;}
+public AppAiAssetsAgentAuthorizationsVersionsConnectorsAuthorizationAttemptsResource authorizationAttempts() { return new AppAiAssetsAgentAuthorizationsVersionsConnectorsAuthorizationAttemptsResource(client); }
+public AppAiAssetsAgentAuthorizationsVersionsConnectorsConnectSessionsResource connectSessions() { return new AppAiAssetsAgentAuthorizationsVersionsConnectorsConnectSessionsResource(client); }
+public AppAiAssetsAgentAuthorizationsVersionsConnectorsConnectionResource connection() { return new AppAiAssetsAgentAuthorizationsVersionsConnectorsConnectionResource(client); }
+}
